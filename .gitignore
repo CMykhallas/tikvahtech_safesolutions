@@ -1,4 +1,9 @@
-logs
+# ====================
+# TIKVAH TECH & SAFE SOLUTIONS, LDA
+# .gitignore para Frontend (Vite + React + Tailwind) + Backend (Node.js)
+# ====================
+
+# Logs
 *.log
 npm-debug.log*
 yarn-debug.log*
@@ -6,18 +11,31 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+# Node Modules
 node_modules
+
+# Build Outputs
 dist
 dist-ssr
 *.local
 
+# Editor/IDE
 .vscode/*
 !.vscode/extensions.json
 .idea
+
+# System Files
 .DS_Store
+
+# Visual Studio
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
+
+# Environment Variables (CRÍTICO!)
 .env
+.env.local
+.env.production
+.env.development
